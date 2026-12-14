@@ -1,0 +1,96 @@
+/* --MOBILFORMAT-- */
+@media (width < 600px) {
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* --VARIABLER-- */
+div {
+  --btn-corners: 10px;
+}
+
+/* --FONTS OG FARVER-- */
+/* der skal hentes og indsættes nogle andre fonttyper */
+h1,
+h2,
+h3 {
+  font-family: "Times New Roman", Times, serif;
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+}
+
+h4 {
+  /* montserrat */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+p {
+  /* montserrat */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+
+/* header */
+.top-menu {
+  background-color: #214d34;
+}
+
+.globalmenu {
+  background-color: #315b43;
+}
+
+.menu-titler {
+  display: flex;
+}
+
+/* ------------ */
+
+/* footer */
+footer {
+  background-color: #214d34;
+}
+
+/* ------------ */
+
+/* generel baggrund */
+main {
+  background-color: #f3efe7;
+}
+
+/* CTA'er */
+.hero-knap {
+  border: solid 2px #ffffff;
+  border-radius: var(--btn-corners);
+  max-width: 180px;
+  height: 45px;
+  text-align: center;
+  background-color: #0c4875;
+}
+
+.knap {
+  border: solid 2px #000000;
+  border-radius: var(--btn-corners);
+  background-color: #ffffff;
+  max-width: 130px;
+  height: 45px;
+  text-align: center;
+  p {
+    color: #000000;
+    background-color: #ffffff;
+  }
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~ */
