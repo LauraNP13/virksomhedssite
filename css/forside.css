@@ -403,6 +403,10 @@ a {
     height: auto;
     display: block;
   }
+
+  .productcta {
+    font-size: 14px;
+  }
 }
 
 /* Følg os på insta! */
