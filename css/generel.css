@@ -197,6 +197,7 @@ header {
           object-fit: contain;
           width: 25px;
           height: auto;
+          flex-shrink: 0;
         }
         #search {
           width: 45px;
@@ -213,7 +214,7 @@ header {
     align-items: center;
   }
 
-  .cart .cart-icon {
+  .cart, .cart-icon {
     cursor: pointer;
   }
 
