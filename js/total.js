@@ -1,3 +1,25 @@
+/* KURV POPOVER */
+
+// Finder kurvikonet og kurvens popover
+const cartIcon = document.getElementById("cartIcon");
+const cartPopover = document.getElementById("cartPopover");
+
+// Når man klikker på kurvikonet, åbnes eller lukkes popoveren
+cartIcon.addEventListener("click", function () {
+    cartPopover.classList.toggle("active");
+});
+
+
+// Lukker kurvens popover, hvis man klikker udenfor kurven
+document.addEventListener("click", function (event) {
+    if (!event.target.closest(".cart-container")) {
+        cartPopover.classList.remove("active");
+    }
+});
+
+// _____________________________________________________
+
+
 const burger = document.querySelector(".burger");
 const menu = document.querySelector(".menu-titler");
 
@@ -183,24 +205,7 @@ addToCartButtons.forEach(button => {
 });
 
 
-/* KURV POPOVER */
 
-// Finder kurvikonet og kurvens popover
-const cartIcon = document.getElementById("cartIcon");
-const cartPopover = document.getElementById("cartPopover");
-
-// Når man klikker på kurvikonet, åbnes eller lukkes popoveren
-cartIcon.addEventListener("click", function () {
-    cartPopover.classList.toggle("active");
-});
-
-
-// Lukker kurvens popover, hvis man klikker udenfor kurven
-document.addEventListener("click", function (event) {
-    if (!event.target.closest(".cart-container")) {
-        cartPopover.classList.remove("active");
-    }
-});
 
 
 /* PRODUKTGALLERI */

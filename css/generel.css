@@ -213,7 +213,7 @@ header {
     align-items: center;
   }
 
-  .cart-icon {
+  .cart .cart-icon {
     cursor: pointer;
   }
 
@@ -244,6 +244,7 @@ header {
 
   .cart-popover p {
     font-size: 14px;
+    color: #000000;
   }
 
   /* KNAP */

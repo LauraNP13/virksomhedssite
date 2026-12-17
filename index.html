@@ -51,13 +51,21 @@
               <li><a href="kontakt.html">KONTAKT OS</a></li>
             </ul>
           </nav>
-
           <div class="icons">
-            <form action="">
+            <form action="/">
               <input type="search" name="q" id="search" placeholder="Søg..." />
             </form>
-            <img class="cart" src="images/kurv.svg" alt="" />
-            <img class="profile" src="images/profile.svg" alt="" />
+            <!-- KURV FORSØG FEAT CHATGPT-->
+            <div class="cart-container">
+              <img src="images/kurv.svg" alt="Indkøbskurv" class="cart cart-icon" id="cartIcon" />
+
+              <div class="cart-popover" id="cartPopover">
+                <h3>DIN KURV</h3>
+                <p>Din kurv er tom</p>
+                <a href="shop.html">FORTSÆT MED AT SHOPPE</a>
+              </div>
+            </div>
+            <img src="images/profile.svg" alt="" />
           </div>
         </div>
       </section>
